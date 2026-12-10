@@ -19,7 +19,7 @@ jobs:
 
     steps:
       - name: Print runtime inputs
-        runs: | 
+        run: | 
 
           echo "Application Name: ${{ inputs.application_name }}"
           echo "Run Validation: ${{ inputs.run_validation }}"
