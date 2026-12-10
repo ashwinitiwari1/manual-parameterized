@@ -33,7 +33,7 @@ jobs:
             echo "validation_status=skipped" >> "$GITHUB_OUTPUT"
           fi
 
- summary:
+  summary:
     needs: validate
     if: needs.validate.outputs.validation_status == 'success'
     runs-on: ubuntu-latest
